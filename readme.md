@@ -13,7 +13,10 @@ Official code repository for "Drift-diffusion dynamics of hippocampal replay" by
 ```text
 .
 ├── ssm/                                    # Implementation of the switching HMM used in the paper
-├── submission/                             # Code to reproduce paper figures (to be reorganized during revision)
+|
+├── submission/                             # Code to reproduce paper figures
+├── revision/                               # Code to reproduce paper figures
+|
 ├── preprocessing_utils.py                  # Data preprocessing utilities
 ├── preprocessing_Pfeiffer1D.py             # Data preprocessing scipt
 ├── train_Pfeiffer1D.py                     # Probabilistic inference on the preprocessed data
